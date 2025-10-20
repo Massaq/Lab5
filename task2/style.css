@@ -1,0 +1,96 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.chat-container {
+    display: flex;
+    justify-content: space-between;
+    width: 900px;
+    height: 600px;
+    border: 1px solid #ddd;
+    background-color: #fff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.user-panel {
+    width: 200px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.user-panel h2 {
+    font-size: 16px;
+    color: #333;
+    margin-top: 0;
+}
+
+.user-panel input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box; /* Важливо для правильного розрахунку ширини */
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.user-panel button {
+    padding: 10px;
+    background-color: #f0e04d; /* Жовтий колір, як на скріншоті */
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.user-panel button:hover {
+    background-color: #e0d03c;
+}
+
+.message-area {
+    flex-grow: 1; /* Займає весь вільний простір між панелями */
+    border-left: 1px solid #eee;
+    border-right: 1px solid #eee;
+    padding: 10px;
+    overflow-y: auto; /* Додає прокрутку, якщо повідомлень багато */
+    display: flex;
+    flex-direction: column;
+}
+
+/* Стилі для самих повідомлень */
+.message {
+    padding: 10px 15px;
+    border-radius: 18px;
+    margin-bottom: 10px;
+    max-width: 70%;
+    word-wrap: break-word; /* Перенос довгих слів */
+}
+
+.message strong {
+    display: block;
+    font-size: 12px;
+    color: #555;
+    margin-bottom: 4px;
+}
+
+/* Повідомлення від Користувача 1 */
+.message.user1 {
+    background-color: #eef7ff; /* Світло-блакитний */
+    align-self: flex-start; /* Вирівнювання по лівому краю */
+    border-bottom-left-radius: 4px;
+}
+
+/* Повідомлення від Користувача 2 */
+.message.user2 {
+    background-color: #e2ffea; /* Світло-зелений (для розрізнення) */
+    align-self: flex-end; /* Вирівнювання по правому краю */
+    border-bottom-right-radius: 4px;
+}
